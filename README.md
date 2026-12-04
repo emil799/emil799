@@ -92,7 +92,7 @@ I'm a passionate software developer from **Bulgaria** with a love for building r
 <div align="center">
   <!-- Most Used Languages - Separate Section -->
   <h3 align="center">📈 Most Used Languages</h3>
-  <img src="https://raw.githubusercontent.com/emil799/emil799/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=false" height="150" alt="Most Used Languages"  />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emil799&layout=compact&theme=tokyonight&langs_count=8&hide_border=false" height="150" alt="Most Used Languages" />
 
   
   <br/>
@@ -109,21 +109,12 @@ I'm a passionate software developer from **Bulgaria** with a love for building r
 ### 📈 Contribution Activity Graph
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/emil799/emil799/activity-graph-output/activity-graph.svg?custom_title=Contribution%20Activity%20Graph&theme=tokyo-night" height="150" alt="GitHub Activity Graph"  />
-  <img src="https://raw.githubusercontent.com/emil799/emil799/trophy-output/trophy.svg?theme=darkhub" height="150" alt="GitHub Trophies"  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=emil799&theme=tokyo-night&hide_border=false" height="250" alt="GitHub Activity Graph" />
+  <img src="https://github-profile-trophy.vercel.app/?username=emil799&theme=darkhub&column=7&margin-w=15&margin-h=15" height="150" alt="GitHub Trophies" />
 </div>
 
 <br/>
 
-
-
-###
-
-<br clear="both">
-
-<img data-importer="snake" src="https://raw.githubusercontent.com/emil799/emil799/snake-output/snake.svg" alt="Snake animation" />
-
-###
 
 ---
 
