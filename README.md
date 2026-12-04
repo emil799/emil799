@@ -91,7 +91,7 @@ I'm a passionate software developer from **Bulgaria** with a love for building r
 <div align="center">
   <!-- Most Used Languages - Separate Section -->
   <h3 align="center">📈 Most Used Languages</h3>
-  <img align="center" src="https://raw.githubusercontent.com/emil799/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=false" height="150" alt="Most Used Languages"  />
+  <img align="center" src="https://raw.githubusercontent.com/emil799/emil799/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=false" height="150" alt="Most Used Languages"  />
 
   
   <br/>
